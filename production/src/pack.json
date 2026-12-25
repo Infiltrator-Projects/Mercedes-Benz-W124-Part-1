@@ -32,14 +32,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -75,15 +75,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_200d_1985": {
@@ -102,14 +102,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -145,15 +145,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_200d_1989": {
@@ -172,14 +172,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -215,15 +215,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_200e_1988": {
@@ -242,14 +242,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -285,15 +285,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_200e_1992": {
@@ -312,14 +312,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -355,15 +355,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_220e": {
@@ -382,14 +382,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -425,15 +425,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_230e": {
@@ -452,14 +452,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -495,15 +495,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_250d": {
@@ -522,14 +522,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -565,15 +565,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_250dturbo": {
@@ -592,14 +592,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -635,15 +635,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_260e": {
@@ -662,14 +662,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -705,15 +705,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_280e": {
@@ -732,14 +732,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -775,15 +775,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_300d": {
@@ -802,14 +802,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -845,15 +845,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_300dturbo": {
@@ -872,14 +872,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -915,15 +915,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_300e": {
@@ -942,14 +942,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -985,15 +985,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_300e4matic": {
@@ -1012,14 +1012,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -1055,15 +1055,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_300e_24": {
@@ -1082,14 +1082,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39005",
         "$SKILL_PERSONAL 1"
@@ -1125,15 +1125,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_320e": {
@@ -1152,14 +1152,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1195,15 +1195,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_400e": {
@@ -1222,14 +1222,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1265,15 +1265,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_500e": {
@@ -1292,14 +1292,14 @@
         "$RESOURCE_CAPACITY 4",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1333,17 +1333,17 @@
       ],
       "dimensions": {
         "length": 4.74,
-        "height": 1.43,
+        "height": 1.41,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.75,
+          0.739
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.225
       }
     },
     "w124_e200": {
@@ -1362,14 +1362,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1405,15 +1405,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e200diesel": {
@@ -1432,14 +1432,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1471,15 +1471,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e220": {
@@ -1498,14 +1498,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1541,15 +1541,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e250diesel": {
@@ -1568,14 +1568,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1611,15 +1611,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e280": {
@@ -1638,14 +1638,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1681,15 +1681,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e300diesel": {
@@ -1708,14 +1708,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1751,15 +1751,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e300turbodiesel": {
@@ -1778,14 +1778,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1821,15 +1821,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e320": {
@@ -1848,14 +1848,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1891,15 +1891,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e420": {
@@ -1918,14 +1918,14 @@
         "$RESOURCE_CAPACITY 5",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -1961,15 +1961,15 @@
         "length": 4.74,
         "height": 1.43,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "w124_e500": {
@@ -1988,14 +1988,14 @@
         "$RESOURCE_CAPACITY 4",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -2029,17 +2029,17 @@
       ],
       "dimensions": {
         "length": 4.74,
-        "height": 1.43,
+        "height": 1.41,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.75,
+          0.739
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.225
       }
     },
     "w124_e60amg": {
@@ -2058,14 +2058,14 @@
         "$RESOURCE_CAPACITY 4",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69511 2.28622",
-        "$LIGHT_FORWARD 0.61962 0.69511 2.28622",
-        "$LIGHT_BLINKER -0.77647 0.69611 2.23820",
-        "$LIGHT_BLINKER 0.77647 0.69611 2.23820",
-        "$LIGHT_BACKWARD -0.55337 0.68019 -2.30150",
-        "$LIGHT_BACKWARD 0.55337 0.68019 -2.30150",
-        "$LIGHT_BLINKER -0.74432 0.68019 -2.32930",
-        "$LIGHT_BLINKER 0.74432 0.68019 -2.32930",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.29500",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.29500",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.24100",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.24100",
+        "$LIGHT_BACKWARD -0.58800 0.71600 -2.28000",
+        "$LIGHT_BACKWARD 0.58800 0.71600 -2.28000",
+        "$LIGHT_BLINKER -0.76600 0.75700 -2.25200",
+        "$LIGHT_BLINKER 0.76600 0.75700 -2.25200",
         "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23369 -2.31639",
         "$COUNTRY 39003",
         "$SKILL_PERSONAL 1"
@@ -2099,17 +2099,17 @@
       ],
       "dimensions": {
         "length": 4.74,
-        "height": 1.43,
+        "height": 1.41,
         "axle_z": [
-          1.522,
-          -1.278
+          1.626,
+          -1.174
         ],
-        "wheel_radius": 0.3232,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7375,
-          0.717
+          0.75,
+          0.739
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.225
       }
     },
     "vf124_250d_binz_ambulance": {
@@ -2128,14 +2128,14 @@
         "$RESOURCE_CAPACITY 1",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69900 2.60122",
-        "$LIGHT_FORWARD 0.61962 0.69900 2.60122",
-        "$LIGHT_BLINKER -0.77647 0.70000 2.55320",
-        "$LIGHT_BLINKER 0.77647 0.70000 2.55320",
-        "$LIGHT_BACKWARD -0.55337 0.68400 -2.61650",
-        "$LIGHT_BACKWARD 0.55337 0.68400 -2.61650",
-        "$LIGHT_BLINKER -0.74432 0.68400 -2.64430",
-        "$LIGHT_BLINKER 0.74432 0.68400 -2.64430",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.61000",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.61000",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.55600",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.55600",
+        "$LIGHT_BACKWARD -0.73200 0.63100 -2.59500",
+        "$LIGHT_BACKWARD 0.73200 0.63100 -2.59500",
+        "$LIGHT_BLINKER -0.76600 0.70300 -2.56700",
+        "$LIGHT_BLINKER 0.76600 0.70300 -2.56700",
         "$SIREN_POINT -0.52512 2.01600 0.10447",
         "$SIREN_POINT 0.52512 2.01600 0.10447",
         "$SIREN_POINT 0.00000 2.01600 -2.28096",
@@ -2159,15 +2159,15 @@
         "length": 5.37,
         "height": 2.076,
         "axle_z": [
-          1.837,
-          -1.593
+          1.941,
+          -1.489
         ],
-        "wheel_radius": 0.333,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7321,
-          0.7092
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     },
     "vf124_250d_miesen_ambulance": {
@@ -2186,14 +2186,14 @@
         "$RESOURCE_CAPACITY 1",
         "$LOD1 lod1.nmf",
         "$LODDISTANCE1 95",
-        "$LIGHT_FORWARD -0.61962 0.69900 2.60122",
-        "$LIGHT_FORWARD 0.61962 0.69900 2.60122",
-        "$LIGHT_BLINKER -0.77647 0.70000 2.55320",
-        "$LIGHT_BLINKER 0.77647 0.70000 2.55320",
-        "$LIGHT_BACKWARD -0.55337 0.68400 -2.61650",
-        "$LIGHT_BACKWARD 0.55337 0.68400 -2.61650",
-        "$LIGHT_BLINKER -0.74432 0.68400 -2.64430",
-        "$LIGHT_BLINKER 0.74432 0.68400 -2.64430",
+        "$LIGHT_FORWARD -0.55200 0.65600 2.61000",
+        "$LIGHT_FORWARD 0.55200 0.65600 2.61000",
+        "$LIGHT_BLINKER -0.79400 0.66000 2.55600",
+        "$LIGHT_BLINKER 0.79400 0.66000 2.55600",
+        "$LIGHT_BACKWARD -0.73200 0.63100 -2.59500",
+        "$LIGHT_BACKWARD 0.73200 0.63100 -2.59500",
+        "$LIGHT_BLINKER -0.76600 0.70300 -2.56700",
+        "$LIGHT_BLINKER 0.76600 0.70300 -2.56700",
         "$SIREN_POINT -0.52512 2.08200 0.10447",
         "$SIREN_POINT 0.52512 2.08200 0.10447",
         "$SIREN_POINT 0.00000 2.08200 -2.28096",
@@ -2217,15 +2217,15 @@
         "length": 5.37,
         "height": 2.142,
         "axle_z": [
-          1.837,
-          -1.593
+          1.941,
+          -1.489
         ],
-        "wheel_radius": 0.333,
+        "wheel_radius": 0.323,
         "track_half": [
-          0.7321,
-          0.7092
+          0.749,
+          0.733
         ],
-        "tyre_width": 0.19488
+        "tyre_width": 0.195
       }
     }
   },
