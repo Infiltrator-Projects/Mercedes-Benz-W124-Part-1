@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W124 · Part 1](previewimage.png)
 
+## History
+
+When Mercedes-Benz unveiled the 124 series in November 1984, the new saloon combined a steeply tapered boot, flush glazing and a single windscreen wiper that extended its reach into the corners of the glass. The multi-link rear suspension developed for the compact 190 now carried a much larger family of cars.
+
+The range stretched from the four-cylinder 200 D to one of the most discreet performance saloons of its day. Porsche helped develop and assemble the **500 E**, which made its public debut in Paris in 1990. Wider front wings and a lower stance gave the main outward clues to the five-litre V8 beneath the bonnet.
+
+In 1993 Mercedes-Benz formally introduced the E-Class name. The 500 E became the E 500, and the same change in badge order spread across the range. The two naming conventions in this collection trace that transition within a single generation.
+
 ## Installation
 
 1. [Download 900000124.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W124-Part-1/raw/refs/heads/main/production/900000124.zip).
